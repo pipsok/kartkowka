@@ -1,0 +1,21 @@
+git init   
+1)git add .   
+git status    
+git config user.name "Your Name"  
+git config user.email "pawelquick@gmail.com"  
+2)git commit -m "pusty projekt"  
+git log     
+git remote add origin https://github.com/pipsok/powtorka3klasa.git
+git push -u origin master
+3)git push
+
+
+
+
+
+
+match_parent rodzic
+wrap_content zawartość
+
+dp
+sp
